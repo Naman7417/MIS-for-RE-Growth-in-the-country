@@ -1,11 +1,11 @@
 source,status,message,retrieved_at_utc
-mnre_physical_progress,error,"`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.",2026-12-01T12:42:17+00:00
-mnre_year_wise_achievement,error,"`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.",2026-12-01T12:42:18+00:00
-cea_report_links,error,404 Client Error:  for url: https://cea.nic.in/executive-summary-report/?lang=en,2026-12-01T12:42:19+00:00
-nghm_projects,error,"HTTPSConnectionPool(host='nghm.mnre.gov.in', port=443): Max retries exceeded with url: /project?language=en (Caused by ConnectTimeoutError(<HTTPSConnection(host='nghm.mnre.gov.in', port=443) at 0x7dbb80593610>, 'Connection to nghm.mnre.gov.in timed out. (connect timeout=45)'))",2026-12-01T12:43:04+00:00
-pm_surya_ghar,error,"`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.",2026-12-01T12:43:12+00:00
-pm_kusum,error,"`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.",2026-12-01T12:43:27+00:00
+mnre_physical_progress,error,"`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.",2026-12-04T11:52:28+00:00
+mnre_year_wise_achievement,error,"`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.",2026-12-04T11:52:29+00:00
+cea_report_links,error,404 Client Error:  for url: https://cea.nic.in/executive-summary-report/?lang=en,2026-12-04T11:52:30+00:00
+nghm_projects,error,"HTTPSConnectionPool(host='nghm.mnre.gov.in', port=443): Max retries exceeded with url: /project?language=en (Caused by ConnectTimeoutError(<HTTPSConnection(host='nghm.mnre.gov.in', port=443) at 0x7fe878dd3750>, 'Connection to nghm.mnre.gov.in timed out. (connect timeout=45)'))",2026-12-04T11:53:16+00:00
+pm_surya_ghar,error,"`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.",2026-12-04T11:53:24+00:00
+pm_kusum,error,"`Import html5lib` failed.  Use pip, conda, or your preferred package management tool to install the html5lib package.",2026-12-04T11:53:39+00:00
 nsgm_smart_meters,error,"Page.goto: Timeout 90000ms exceeded.
 Call log:
   - navigating to ""https://www.nsgm.gov.in/en/sm-stats-all"", waiting until ""domcontentloaded""
-",2026-12-01T12:44:57+00:00
+",2026-12-04T11:55:09+00:00
